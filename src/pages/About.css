@@ -1,0 +1,126 @@
+.about-container {
+  font-family: "Poppins", sans-serif;
+  color: #1e293b;
+  background: linear-gradient(135deg, #f6f9fc, #eaf9f4);
+}
+
+/* ---------- HERO SECTION ---------- */
+.about-hero {
+  text-align: center;
+  padding: 90px 10%;
+  background: linear-gradient(135deg, #e6f7f2, #ffffff);
+}
+
+.about-hero h1 {
+  font-size: 40px;
+  color: #00bfa6;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.about-hero p {
+  font-size: 18px;
+  color: #475569;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+.about-hero-img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 14px;
+  margin-top: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.about-hero-img:hover {
+  transform: scale(1.03);
+}
+
+/* ---------- INFO SECTION ---------- */
+.about-info {
+  padding: 80px 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-row {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 30px;
+  width: 100%;
+}
+
+.about-box {
+  flex: 1;
+  min-width: 280px;
+  max-width: 480px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px 25px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.about-box:hover {
+  background: #e6f7f2;
+  transform: translateY(-6px);
+}
+
+.about-box h3 {
+  color: #00bfa6;
+  font-size: 20px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.about-box p {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: #00bfa6;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  margin-top: 60px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 992px) {
+  .about-hero {
+    padding: 70px 8%;
+  }
+
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .about-hero-img {
+    max-width: 440px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-hero {
+    padding: 60px 6%;
+  }
+
+  .about-box {
+    padding: 25px 20px;
+  }
+
+  .about-hero h1 {
+    font-size: 28px;
+  }
+}

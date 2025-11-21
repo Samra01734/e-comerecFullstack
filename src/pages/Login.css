@@ -1,0 +1,132 @@
+/* ✅ MAIN CONTAINER (Logout Page) */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  padding: 60px 8%;
+  background: linear-gradient(135deg, #f5fff9, #eafcf2);
+  min-height: 90vh;
+  flex-wrap: wrap;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ✅ LEFT LOGOUT IMAGE */
+.register-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-img img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(0, 128, 96, 0.15);
+  transition: 0.3s ease-in-out;
+}
+
+.register-img img:hover {
+  transform: scale(1.03);
+}
+
+/* ✅ LOGOUT MESSAGE BOX */
+.logout-box {
+  flex: 1;
+  max-width: 360px;
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 22px rgba(0, 128, 96, 0.10);
+  text-align: center;
+  animation: slideUp 0.5s ease;
+}
+
+.logout-box h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #d32f2f;   /* ✅ Logout red color */
+  margin-bottom: 12px;
+}
+
+.logout-box p {
+  font-size: 16px;
+  color: #455a64;
+  margin-bottom: 25px;
+}
+
+/* ✅ LOGOUT BUTTON */
+.logout-box button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #00996b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-box button:hover {
+  background: #007f59;
+  transform: translateY(-2px);
+}
+
+/* ✅ FOOTER */
+.form-footer {
+  text-align: center;
+  padding: 12px 0;
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+/* ✅ ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ✅ RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .register-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .register-img img {
+    max-width: 260px;
+  }
+
+  .logout-box {
+    max-width: 330px;
+    padding: 30px 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .register-container {
+    padding: 40px 5%;
+  }
+
+  .register-img img {
+    max-width: 220px;
+  }
+
+  .logout-box {
+    padding: 26px 20px;
+  }
+
+  .logout-box h2 {
+    font-size: 24px;
+  }
+}

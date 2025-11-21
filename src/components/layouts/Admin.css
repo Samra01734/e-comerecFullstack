@@ -1,0 +1,103 @@
+/* Base Layout */
+.admin-container {
+  display: flex;
+  height: 100vh;
+  background-color: #f9fefb;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Sidebar */
+.admin-sidebar {
+  width: 220px;
+  background-color: #a8e6cf;
+  padding: 25px 15px;
+  border-right: 2px solid #9edbbf;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-sidebar h2 {
+  color: #056b47;
+  margin-bottom: 25px;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.admin-sidebar li {
+  margin: 12px 0;
+  text-align: center;
+}
+
+.admin-sidebar a {
+  text-decoration: none;
+  color: #056b47;
+  font-weight: 500;
+  padding: 8px 0;
+  display: block;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.admin-sidebar a:hover {
+  background-color: #c8f7df;
+}
+
+/* Main Content */
+.admin-content {
+  flex: 1;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  margin: 25px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  overflow-y: auto;
+}
+
+.admin-page h2 {
+  color: #056b47;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Table Styling */
+.admin-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.admin-page th,
+.admin-page td {
+  border: 1px solid #d4edda;
+  padding: 10px;
+  text-align: left;
+}
+
+.admin-page th {
+  background-color: #81c784;
+  color: white;
+}
+
+.admin-page tr:nth-child(even) {
+  background-color: #f0fdf4;
+}
+
+/* Contact List */
+.contact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-list li {
+  background-color: #e8f5e9;
+  border-left: 4px solid #81c784;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}

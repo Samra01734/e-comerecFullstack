@@ -1,0 +1,127 @@
+/* ------------------- MAIN CONTAINER ------------------- */
+.notfound-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6fff9, #e8fcf1);
+  padding: 40px 8%;
+  font-family: "Poppins", sans-serif;
+  color: #1e293b;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+/* ------------------- CONTENT SIDE ------------------- */
+.notfound-content {
+  max-width: 500px;
+}
+
+.notfound-content h1 {
+  font-size: 120px;
+  font-weight: 800;
+  color: #00bfa6;
+  margin-bottom: 10px;
+  text-shadow: 0 5px 20px rgba(0, 191, 166, 0.2);
+}
+
+.notfound-content h2 {
+  font-size: 28px;
+  color: #005c38;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.notfound-content p {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* ------------------- BUTTONS ------------------- */
+.notfound-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-home,
+.btn-report {
+  text-decoration: none;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+/* HOME BUTTON */
+.btn-home {
+  background: #00bfa6;
+  color: #fff;
+  box-shadow: 0 5px 15px rgba(0, 191, 166, 0.25);
+}
+
+.btn-home:hover {
+  background: #00986b;
+  transform: translateY(-2px);
+}
+
+/* REPORT BUTTON */
+.btn-report {
+  background: transparent;
+  color: #00bfa6;
+  border: 2px solid #00bfa6;
+}
+
+.btn-report:hover {
+  background: #00bfa6;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ------------------- IMAGE SIDE ------------------- */
+.notfound-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 5px 25px rgba(0, 128, 96, 0.1);
+  transition: all 0.4s ease;
+}
+
+.notfound-image img:hover {
+  transform: scale(1.03);
+}
+
+/* ------------------- RESPONSIVE DESIGN ------------------- */
+@media (max-width: 992px) {
+  .notfound-container {
+    flex-direction: column-reverse;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .notfound-content h1 {
+    font-size: 100px;
+  }
+
+  .notfound-image img {
+    max-width: 340px;
+  }
+}
+
+@media (max-width: 600px) {
+  .notfound-container {
+    padding: 50px 5%;
+  }
+
+  .notfound-content h1 {
+    font-size: 80px;
+  }
+
+  .notfound-content h2 {
+    font-size: 22px;
+  }
+}
